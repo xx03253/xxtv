@@ -50,20 +50,6 @@
   },
 
  
-  {
-    "key": "爱刷",
-    "name": "♻️爱刷┃短视",
-    "type": 3,
-    "api": "csp_SsspGuard",
-    "searchable": 0,
-    "quickSearch": 0,
-    "changeable": 0,
-    "style": {
-        "type": "rect",
-        "ratio": 1.597
-    },
-    "ext": []
-},
 {
     "key": "seed",
     "name": "💡聚剧┃四盘",
